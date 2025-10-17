@@ -1,0 +1,1 @@
+arduino-cli upload -p /dev/cu.usbserial-1120 --fqbn arduino:avr:uno ServoTest
